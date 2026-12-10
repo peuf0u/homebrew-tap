@@ -10,12 +10,12 @@ class Mobilecli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mobile-next/mobilecli/releases/download/1.0.13/mobilecli-1.0.13-macos-arm64.zip"
-      sha256 "7144e1844ee72720d607e9a6e08e8023a67ea2bec804f3b442316307b5ffcd85"
+      url "https://github.com/mobile-next/mobilecli/releases/download/1.0.27/mobilecli-1.0.27-macos-arm64.zip"
+      sha256 "07a5d6d6f1d6ce193fcce0a39150ad3a4ebb7c46c9a61799b928e25768d011d4"
     end
     on_intel do
-      url "https://github.com/mobile-next/mobilecli/releases/download/1.0.13/mobilecli-1.0.13-macos-amd64.zip"
-      sha256 "1943640547ee263ee61b79840c17f1de9aa9c1f9da586d099bf4781e419341bf"
+      url "https://github.com/mobile-next/mobilecli/releases/download/1.0.27/mobilecli-1.0.27-macos-amd64.zip"
+      sha256 "dab28c659270744f26f191316b0360db9a7a4018cf65ecfd9b1dd12584b56007"
     end
   end
 
