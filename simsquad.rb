@@ -5,23 +5,23 @@
 class Simsquad < Formula
   desc "Single-binary device-pool provisioner for parallel mobile QA."
   homepage "https://github.com/peuf0u/simsquad"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   depends_on "peuf0u/tap/mobilecli"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/peuf0u/simsquad/releases/download/v0.6.0/simsquad_0.6.0_darwin_amd64.tar.gz"
-      sha256 "0d98bac28f13277ca919903985bb1da193dfabc9b7f1478c110c554b4cfe1277"
+      url "https://github.com/peuf0u/simsquad/releases/download/v0.7.0/simsquad_0.7.0_darwin_amd64.tar.gz"
+      sha256 "dfd5f5efbb6e6e793741ed107f97569c2e06d1ad76922a92acc46a6d3912834a"
 
       define_method(:install) do
         bin.install "simsquad"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/peuf0u/simsquad/releases/download/v0.6.0/simsquad_0.6.0_darwin_arm64.tar.gz"
-      sha256 "a3cb0bd8c65cdd480671331ef79e439dc3c699af8f3e9dc71c115233d583e8c3"
+      url "https://github.com/peuf0u/simsquad/releases/download/v0.7.0/simsquad_0.7.0_darwin_arm64.tar.gz"
+      sha256 "478b47872e9773743b8ebee60159165f68399101a615fcd1b610aa4b920433b7"
 
       define_method(:install) do
         bin.install "simsquad"
@@ -31,15 +31,15 @@ class Simsquad < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/peuf0u/simsquad/releases/download/v0.6.0/simsquad_0.6.0_linux_amd64.tar.gz"
-      sha256 "ae08511d78e42e5be5d5af52814ffb05e66e5dc45f58b802653675b94487039c"
+      url "https://github.com/peuf0u/simsquad/releases/download/v0.7.0/simsquad_0.7.0_linux_amd64.tar.gz"
+      sha256 "28b7cae637c4e53b6e614200f531584d22159fb06b2982f53e1222aad1e37e99"
       define_method(:install) do
         bin.install "simsquad"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/peuf0u/simsquad/releases/download/v0.6.0/simsquad_0.6.0_linux_arm64.tar.gz"
-      sha256 "30ed6f92feb98bee962ea7a9aba4a195313fec3ef30410c0c975f2e5c9cf2401"
+      url "https://github.com/peuf0u/simsquad/releases/download/v0.7.0/simsquad_0.7.0_linux_arm64.tar.gz"
+      sha256 "d90709ba6d64a85290de473585f98e65bd2969b4342b2e24726a2272d7faf077"
       define_method(:install) do
         bin.install "simsquad"
       end
